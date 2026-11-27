@@ -1,4 +1,4 @@
-# ☕ Cafe Sync — Specialty Coffee Shop & Smart Cafe POS Ecosystem
+# ☕ ຍິນດີຕ້ອນຮັບ — ຮ້ານ ໂດລາ ກາເຟ & ອາຫານ
 
 <div align="center">
   <img src="screenshorts/cover.png" alt="Cafe Sync Cover Banner" width="100%" />
